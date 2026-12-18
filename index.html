@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 My Library</h1>
+        <p>Your personal reading space</p>
+    </header>
+
+    <main>
+
+        <section class="library-info">
+            <h2>My Collection</h2>
+            <p>Total Books: <span id="book-count">0</span></p>
+        </section>
+
+        <section class="add-book-section">
+            <h2>Add a New Book</h2>
+
+            <form id="book-form">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Book Title"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="author"
+                    placeholder="Author Name"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="pages"
+                    placeholder="Number of Pages"
+                    min="1"
+                    required
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Book
+                </button>
+
+            </form>
+        </section>
+
+        <section class="books-section">
+            <h2>Your Books</h2>
+
+            <div id="book-container">
+             
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ by Sandy</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
